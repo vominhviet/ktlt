@@ -1,0 +1,10 @@
+3
+NV01
+Nguyen Van An
+12000000 A
+NV02
+Tran Thi Binh
+15000000 B
+NV03
+Le Van Cuong
+10000000 A
